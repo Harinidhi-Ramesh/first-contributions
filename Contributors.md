@@ -56,6 +56,7 @@
 - [Arpit Tak](https://github.com/arpittak027)
 - [Gajjela Vasudev](https://github.com/GajjelaVasudev)
 - [Hemanth](https://github.com/gvshemanth30034)
+- [Harinidhi](https://github.com/Harinidhi-Ramesh)
 - [Harsha](https://github.com/Born-as-Harsha)
 - [Richard Kinyua](https://github.com/vrichie)
 - [Abhishek Goyal ](https://github.com/Abhishek445566)hello my name is abhishek
